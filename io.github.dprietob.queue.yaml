@@ -22,5 +22,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/dprietob/queue.git
-        tag: '1.1.0'
-        commit: 1fd52888e9c95d783d2dc58ea5ba51c82bd98ea2
+        tag: '1.2.0'
+        commit: a4e9c3d85336c242fef366229f5a94f4e4609fcf
